@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #111827;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            background-color: #1f2937;
+            width: 320px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 3px solid #38bdf8;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .bio {
+            color: #9ca3af;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .skills {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background-color: #374151;
+            padding: 7px 12px;
+            margin: 4px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .btn {
+            background-color: #38bdf8;
+            color: #111827;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: white;
+            transform: scale(1.05);
+        }
+
+        .social {
+            margin-top: 20px;
+        }
+
+        .social a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 8px;
+            font-size: 14px;
+        }
+
+        .social a:hover {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="\PROJECTS\projects photo\Moody GitHub-Inspired Studio Portrait.png"alt="Profile Photo width="110" height="110" class="profile-img">
+
+        <h2>UTKARSH PANDEY</h2>
+
+        <p class="bio">
+            BCA Student | Beginner Web Developer
+        </p>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>C</span>
+        </div>
+
+        <button class="btn">Follow Me</button>
+
+        <div class="social">
+            <a href="https://github.com/utkarshpandey2272-web/utkarshpandey2272-web%7C">GitHub</a>
+            <a href="utkarsh.pandey2272@gmail.com">G-MAIL </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
