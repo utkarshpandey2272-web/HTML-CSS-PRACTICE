@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>   
+        <meta charset="UTF-8">
+        <title>CSS media queries</title>
+        <link rel="stylesheet" href="CSS media queries.css">
+    </head>
+    <style>
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: blue;
+}
+
+/* For Tablet */
+@media (max-width: 768px) {
+    body {
+        background-color: lightgreen;
+    }
+
+
+/* For Mobile */
+@media (max-width: 480px) {
+    body {
+        background-color: lightpink;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+    
+    </style>
+<body>
+    
+    <h1>this is CSSS media queries</h1>
+
+    <p> i use paragraph to show the media queries</p>
+
+    <h3>CSS media queries are used to apply different styles to different devices based on their screen size,resolution etc.</h3>
+   
+    <p>for laptop it is default size</p>
+
+    </body>
+</html>
